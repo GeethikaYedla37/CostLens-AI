@@ -7,7 +7,7 @@
 **Name:** YEDLA SAI GEETHIKA  
 **GitHub Username:** GeethikaYedla37  
 **LinkedIn Profile:** https://www.linkedin.com/in/sai-geethika-yedla/  
-**GitHub Project Repository:** https://github.com/GeethikaYedla37/buildathon-mastersunion-reacthyderabad
+**GitHub Project Repository:** https://github.com/GeethikaYedla37/CostLens-AI
 
 ---
 

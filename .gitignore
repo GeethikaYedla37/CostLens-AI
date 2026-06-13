@@ -14,3 +14,9 @@ yarn-error.log*
 .costlens-data/
 submission-patch/
 *.patch
+
+# Local duplicate folders/files created during manual copy/export attempts
+* - Copy/
+* - Copy (*)/
+* - Copy.*
+* - Copy (*).*
